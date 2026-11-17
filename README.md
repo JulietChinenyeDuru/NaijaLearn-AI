@@ -52,7 +52,7 @@ This project was conceived, designed, and built by **Juliet Chineye Duru**, an I
 
 ## Live Demo
 
-🌐 **[https://naijalearn-ai.netlify.app](https://naijalearn-ai.netlify.app)**
+🌐https://naijalearn-ai.com/
 
 The platform is live and accessible globally. No login is required to explore the learning assistant.
 
